@@ -5,3 +5,8 @@
   for = "/*"
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/body-and-beauty-lounge-nieuwe-website.mp4"
+  [headers.values]
+    Access-Control-Allow-Origin = "*"
